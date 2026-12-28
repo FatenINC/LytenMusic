@@ -25,7 +25,7 @@
 
 ## Установка
 
-Готовые файлы лежат в [выпусках](https://github.com/Lyten02/LytenMusic/releases/latest).
+Готовые файлы лежат в [выпусках](https://github.com/FatenINC/LytenMusic/releases/latest).
 
 - **Windows 10 и 11, x64.** Запусти установщик `…-windows-x64-setup.exe`. Платной подписи у плеера нет, поэтому Windows может показать синее окно: нажми «Подробнее», затем «Выполнить в любом случае».
 - **Linux x64.** Нужны `webkit2gtk-4.1` и кодеки GStreamer (`gst-plugins-good`, `gst-libav`). Распакуй архив и запусти `./install-linux.sh`.
@@ -36,7 +36,7 @@
 
 ## Что здесь лежит
 
-Готовые версии плеера и открытый модуль переноса плейлистов. Код самого плеера закрыт.
+Готовые версии плеера и открытый модуль переноса плейлистов. Код самого плеера закрыт и доступен участникам команды в [FatenINC/LytenMusic-app](https://github.com/FatenINC/LytenMusic-app).
 
 Модуль написан на Rust и только читает чужие списки, без входа в сервисы:
 
@@ -66,7 +66,7 @@ for song in list.songs {
 
 ## Ошибки и пожелания
 
-Пиши в [Issues](https://github.com/Lyten02/LytenMusic/issues). Не прикладывай `spotify.json`, `genius.json` и `people.json`: в них сохранённый вход.
+Пиши в [Issues](https://github.com/FatenINC/LytenMusic/issues). Не прикладывай `spotify.json`, `genius.json` и `people.json`: в них сохранённый вход.
 
 ## Лицензия
 
