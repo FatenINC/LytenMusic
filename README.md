@@ -2,6 +2,8 @@
 
 Музыкальный плеер для Windows, Linux, macOS и Android. Ищет сразу в YouTube, SoundCloud и Spotify и сам подбирает музыку по твоим любимым песням.
 
+**[Слушать в браузере](https://lyten02.github.io/LytenMusic/)** — без установки и регистрации, на компьютере и телефоне.
+
 ![Главная](docs/images/home.png)
 
 ![Экран песни с текстом](docs/images/song.png)
